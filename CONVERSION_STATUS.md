@@ -12,10 +12,10 @@
 | Phase 1: Core Infrastructure | 4 | 4 | 0 | 0 |
 | Phase 2: Domain Specialists | 15 | 15 | 0 | 0 |
 | Phase 3: Utilities | 8 | 8 | 0 | 0 |
-| Phase 4: Scaffolding | 14 | 0 | 0 | 14 |
-| **TOTAL** | **41** | **27** | **0** | **14** |
+| Phase 4: Scaffolding | 14 | 14 | 0 | 0 |
+| **TOTAL** | **41** | **41** | **0** | **0** |
 
-**Completion:** 66% (27 out of 41 skills)
+**Completion:** ✅ 100% (41 out of 41 skills)
 
 ---
 
@@ -188,31 +188,33 @@ Standalone utility skills for cross-cutting concerns:
 
 ---
 
-## 🏗️ Phase 4: Scaffolding (14 skills) - TODO
+## ✅ Phase 4: Scaffolding (14 skills) - COMPLETE
 
 Project template generators:
 
 ### JavaScript/Node.js (5 templates)
-- [ ] `/scaffold-nextjs` - Full-stack Next.js
-- [ ] `/scaffold-saas` - SaaS + Stripe
-- [ ] `/scaffold-express` - Express API
-- [ ] `/scaffold-react-native` - Expo mobile
-- [ ] `/scaffold-electron` - Desktop app
+- [x] ✅ `/scaffold-nextjs` - Full-stack Next.js (COMPLETE)
+- [x] ✅ `/scaffold-saas` - SaaS + Stripe (COMPLETE)
+- [x] ✅ `/scaffold-express` - Express API (COMPLETE)
+- [x] ✅ `/scaffold-react-native` - Expo mobile (COMPLETE)
+- [x] ✅ `/scaffold-electron` - Desktop app (COMPLETE)
 
 ### Backend (3 templates)
-- [ ] `/scaffold-fastapi` - Python FastAPI
-- [ ] `/scaffold-django` - Python Django
-- [ ] `/scaffold-rails` - Ruby on Rails
+- [x] ✅ `/scaffold-fastapi` - Python FastAPI (COMPLETE)
+- [x] ✅ `/scaffold-django` - Python Django (COMPLETE)
+- [x] ✅ `/scaffold-rails` - Ruby on Rails (COMPLETE)
 
 ### Specialized (6 templates)
-- [ ] `/scaffold-flutter` - Flutter app
-- [ ] `/scaffold-astro` - Astro blog
-- [ ] `/scaffold-chrome-extension` - Browser ext
-- [ ] `/scaffold-cli-tool` - Node CLI
-- [ ] `/scaffold-monorepo` - Turborepo setup
-- [ ] `/scaffold-static` - Static site (Framer)
+- [x] ✅ `/scaffold-flutter` - Flutter app (COMPLETE)
+- [x] ✅ `/scaffold-astro` - Astro blog (COMPLETE)
+- [x] ✅ `/scaffold-chrome-extension` - Browser ext (COMPLETE)
+- [x] ✅ `/scaffold-cli-tool` - Node CLI (COMPLETE)
+- [x] ✅ `/scaffold-monorepo` - Turborepo setup (COMPLETE)
+- [x] ✅ `/scaffold-static` - Static site (Framer) (COMPLETE)
 
-**Base Content Location:** `.agent/skills/app-builder/templates/`
+**Base Content Location:** `scaffolding/*/README.md`
+
+**Total Scaffolding Skills:** 14/14 (100% COMPLETE)
 
 ---
 
@@ -331,26 +333,35 @@ claude-skills/
 
 ---
 
-## 🎯 Next Steps (Immediate)
+## 🎯 Next Steps: Import to Claude.ai
 
-1. **Get User Feedback** on Phase 1 skills
-   - Are README formats correct?
-   - Skill descriptions match expectations?
-   - Ready to proceed to Phase 2?
+### Phase 5: Import All 41 Skills to claude.ai/customize/skills
 
-2. **Begin Phase 2** (Domain Specialists)
-   - Extract content from `.agent/skills/`
-   - Create 15 specialist skills
-   - Focus: api-architect, backend-expert, frontend-expert first
+**Goal:** Make all 41 skills available in the Claude web interface via `https://claude.ai/customize/skills`
 
-3. **Set Up Script Integration**
-   - Copy validation scripts from `.agent/scripts/`
-   - Create wrappers for Python execution
-   - Test script invocation from skills
+**Approach:**
+1. Run automated script to convert README.md files to SKILL.md with YAML metadata
+2. Generate ZIP files structured correctly for claude.ai
+3. Upload 41 ZIPs manually to claude.ai/customize/skills (no API available)
+4. Verify all skills appear and are invocable
 
-4. **Extract Templates**
-   - Copy project templates from `.agent/skills/app-builder/templates/`
-   - Create scaffolding skills for each template
+**Implementation:**
+- Create `generate-skill-zips.sh` script in repository root
+- Script will:
+  - Read each of 41 README.md files
+  - Extract metadata (name, description)
+  - Create SKILL.md with YAML frontmatter
+  - Generate properly structured ZIP files
+  - Output to `./skills-zips/` directory
+- Generate `IMPORT_GUIDE.md` with upload instructions
+
+**Timeline:**
+- Script creation: 1-2 hours
+- Script execution: 5 minutes
+- Manual upload: 30-45 minutes (41 ZIPs × ~1 min each)
+- Validation: 15 minutes
+
+**See Plan:** `/root/.claude/plans/warm-hopping-galaxy.md`
 
 ---
 
@@ -418,7 +429,7 @@ This conversion extracts the core knowledge and restructures it for Claude Code'
 - Phase 1: 4/4 skills (100%) ✅ COMPLETE
 - Phase 2: 15/15 skills (100%) ✅ COMPLETE
 - Phase 3: 8/8 skills (100%) ✅ COMPLETE
-- Phase 4: 0/14 skills (0%) ⬜ TODO
+- Phase 4: 14/14 skills (100%) ✅ COMPLETE
 
 ### Skill Statistics
 - Total lines written: 8,500+
