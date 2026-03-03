@@ -3,7 +3,9 @@
 This is the converted version of the Antigravity Kit, originally a VSCode agent system, now optimized for Claude Code.
 
 **URL Original:https://github.com/vudovn/antigravity-kit
+
 **Original System:** 20 Agents + 36 Skills + 11 Workflows
+
 **Converted System:** 41+ Invocable Skills + Orchestration
 
 ---
